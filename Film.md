@@ -6,6 +6,7 @@ The project is about a film review website -
    - Login Page and all others included in MVC
    - Film View Page
    - Director View Page
+   - Film Search View Page
 
 //requirements extracted
 
