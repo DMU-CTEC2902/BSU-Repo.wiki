@@ -1,3 +1,5 @@
- The Project is for a film Review website, in order to achieve success the system will have to be an online based site where users can create accounts and log in, once in they will be able to add new films, or remove/edit the ones theyve added already. Admins accounts should have the ability to remove messages and users.
+ The Project is for a film Review website, in order to achieve success the system will have to be an online based site where users can create accounts and log in, once in they will be able to add new films, or remove/edit the ones they've added already. Admins accounts should have the ability to remove messages and users.
 
 Developers will need to program the website itself after receiving instructions from the system analysts on what to do, the main functionality and code overall will be the primary responsibility.   
+
+System analysts will be required to instruct the developers as to what they should be creating and what it should look like, this is done through creating an ERD and Class diagram that will inform them what they will need to include within their model and classes. also, they will be in charge of maintaining the github repository.
